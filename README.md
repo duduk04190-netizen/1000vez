@@ -1,4 +1,4 @@
-# Gblas AimBot — Free Fire Android
+# Gblas AimBot — Free Fire Android 
 
 Aimbot sem root para Free Fire usando Accessibility Service + MediaProjection.
 
